@@ -20,15 +20,15 @@ CSV Data for input
 
 ## Project Structure
 data_warehouse_csv/
-├── customers.csv
-├── products.csv
-└── sales.csv
+customers.csv
+products.csv
+sales.csv
 
 sql/
-├── create_tables.sql       -- Dimension and fact table creation
-├── load_staging.sql        -- Loading CSV files into tmp tables
-├── etl.sql                 -- Transform and insert into final tables
-└── queries.sql             -- Example analytical queries
+create_tables.sql       -- Dimension and fact table creation
+load_staging.sql        -- Loading CSV files into tmp tables
+etl.sql                 -- Transform and insert into final tables
+queries.sql             -- Example analytical queries
 
 ## How to Run
 

@@ -1,0 +1,4 @@
+date_id;customer_id;product_id;quantity;total_amount
+1;1;1;2;2400
+2;2;2;1;800
+3;3;3;1;150
